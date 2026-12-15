@@ -1,0 +1,38 @@
+/* Keep the built-in shinydashboard black skin, typography and buttons. */
+#cartBadge { padding: 15px; line-height: 20px; }
+.scroll, #summaryTable { overflow-x: auto; }
+.scroll table { width: 100% !important; white-space: nowrap; }
+.tab-pane .btn-primary { color: white; }
+.selection, .actions, .legendRow, .total {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin: 14px 0;
+}
+.selection .form-group { margin: 0; width: auto; }
+#detail { flex: 1 1 220px; }
+.total { font-size: 20px; }
+#total { font-weight: bold; }
+.controls, .split { display: grid; gap: 0 24px; }
+.controls { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 18px; }
+.controls .form-group, .map { width: 100% !important; }
+.split { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.split.lab { grid-template-columns: minmax(0, 1.7fr) minmax(280px, 1fr); }
+.offer { margin: 22px 0 14px; }
+.offer h2 { margin-top: 6px; }
+.legendRow span::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 5px; }
+.legendRow span:nth-child(1)::before { background: #315be4; }
+.legendRow span:nth-child(2)::before { background: #118779; }
+.legendRow span:nth-child(3)::before { background: #8450be; }
+#voteCount { font-weight: bold; }
+#map { isolation: isolate; }
+#inbox { margin-top: 10px; }
+@media (max-width: 1200px) {
+  .split.lab { grid-template-columns: 100%; }
+}
+@media (max-width: 1050px) {
+  .split { grid-template-columns: 100%; }
+  .controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.sample { display:flex;align-items:center;gap:16px;margin-bottom:14px;flex-wrap:wrap }
+#marketTab { margin-bottom:14px }
+#marketTab + .tab-content p { margin-top:12px }
+#evidence td { white-space:normal;min-width:52px }
+#evidence td:last-child { min-width:180px }

@@ -1,0 +1,70 @@
+"provider","region","plan","days","data_gb","unlimited","price_usd","hotspot","hotspot_gb","source_url","observed_on","notes","usd_per_gb"
+"Airalo","Japan","Japan Unlimited 3 days",3,,TRUE,10,"Unknown",,"https://www.airalo.com/japan-esim","2026-12-15","Unlimited tab. Fair use may apply.",
+"Airalo","Japan","Japan Unlimited 5 days",5,,TRUE,15,"Unknown",,"https://www.airalo.com/japan-esim","2026-12-15","Unlimited tab. Fair use may apply.",
+"Airalo","Japan","Japan Unlimited 7 days",7,,TRUE,20,"Unknown",,"https://www.airalo.com/japan-esim","2026-12-15","Unlimited tab. Fair use may apply.",
+"Airalo","Japan","Japan Unlimited 10 days",10,,TRUE,27,"Unknown",,"https://www.airalo.com/japan-esim","2026-12-15","Unlimited tab. Fair use may apply.",
+"Airalo","Japan","Japan Unlimited 15 days",15,,TRUE,38,"Unknown",,"https://www.airalo.com/japan-esim","2026-12-15","Unlimited tab. Fair use may apply.",
+"Airalo","Japan","Japan Unlimited 30 days",30,,TRUE,60,"Unknown",,"https://www.airalo.com/japan-esim","2026-12-15","Unlimited tab. Fair use may apply.",
+"Nomad","Japan","Japan Unlimited 3 days",3,,TRUE,9,"Allowed",,"https://www.nomadesim.com/japan-eSIM","2026-12-15","Plan card USD price.",
+"Nomad","Japan","Japan Unlimited 5 days",5,,TRUE,14,"Allowed",,"https://www.nomadesim.com/japan-eSIM","2026-12-15","Plan card USD price.",
+"Nomad","Japan","Japan Unlimited 7 days",7,,TRUE,18,"Allowed",,"https://www.nomadesim.com/japan-eSIM","2026-12-15","Plan card USD price.",
+"Nomad","Japan","Japan Unlimited 10 days",10,,TRUE,25,"Allowed",,"https://www.nomadesim.com/japan-eSIM","2026-12-15","Plan card USD price.",
+"Nomad","Japan","Japan Unlimited 15 days",15,,TRUE,35,"Allowed",,"https://www.nomadesim.com/japan-eSIM","2026-12-15","Plan card USD price.",
+"Nomad","Japan","Japan Unlimited 21 days",21,,TRUE,47,"Allowed",,"https://www.nomadesim.com/japan-eSIM","2026-12-15","Plan card USD price.",
+"Nomad","Japan","Japan 1 GB 7 days",7,1,FALSE,4,"Allowed",,"https://www.nomadesim.com/japan-eSIM","2026-12-15","Plan card USD price.",4
+"Nomad","Japan","Japan 3 GB 30 days",30,3,FALSE,6,"Allowed",,"https://www.nomadesim.com/japan-eSIM","2026-12-15","Plan card USD price.",2
+"Nomad","Japan","Japan 5 GB 30 days",30,5,FALSE,9,"Allowed",,"https://www.nomadesim.com/japan-eSIM","2026-12-15","Plan card USD price.",1.8
+"Nomad","Japan","Japan 10 GB 30 days",30,10,FALSE,12,"Allowed",,"https://www.nomadesim.com/japan-eSIM","2026-12-15","Sale price.",1.2
+"Nomad","Japan","Japan 20 GB 30 days",30,20,FALSE,21,"Allowed",,"https://www.nomadesim.com/japan-eSIM","2026-12-15","Sale price.",1.05
+"Nomad","Japan","Japan 50 GB 30 days",30,50,FALSE,35,"Allowed",,"https://www.nomadesim.com/japan-eSIM","2026-12-15","Plan card USD price.",0.7
+"Nomad","Europe","Europe Unlimited 5 days",5,,TRUE,19,"Allowed",,"https://www.nomadesim.com/europe-eSIM","2026-12-15","Default displayed Europe plan cards.",
+"Nomad","Europe","Europe Unlimited 10 days",10,,TRUE,35,"Allowed",,"https://www.nomadesim.com/europe-eSIM","2026-12-15","Default displayed Europe plan cards.",
+"Nomad","Europe","Europe 1 GB 7 days",7,1,FALSE,7,"Allowed",,"https://www.nomadesim.com/europe-eSIM","2026-12-15","Default displayed Europe plan cards.",7
+"Nomad","Europe","Europe 3 GB 30 days",30,3,FALSE,13,"Allowed",,"https://www.nomadesim.com/europe-eSIM","2026-12-15","Default displayed Europe plan cards.",4.33333333333333
+"Nomad","Europe","Europe 5 GB 30 days",30,5,FALSE,19,"Allowed",,"https://www.nomadesim.com/europe-eSIM","2026-12-15","Default displayed Europe plan cards.",3.8
+"Nomad","Europe","Europe 10 GB 30 days",30,10,FALSE,25,"Allowed",,"https://www.nomadesim.com/europe-eSIM","2026-12-15","Default displayed Europe plan cards.",2.5
+"Nomad","Europe","Europe 20 GB 30 days",30,20,FALSE,29,"Allowed",,"https://www.nomadesim.com/europe-eSIM","2026-12-15","Default displayed Europe plan cards.",1.45
+"Nomad","Europe","Europe 50 GB 30 days",30,50,FALSE,39,"Allowed",,"https://www.nomadesim.com/europe-eSIM","2026-12-15","Default displayed Europe plan cards.",0.78
+"Quibity","Japan","Japan 1 GB 7 days",7,1,FALSE,6.5,"Allowed",,"https://esim.sm/en/travel-to/japan","2026-12-15","Before cashback.",6.5
+"Quibity","Japan","Japan 3 GB 15 days",15,3,FALSE,10.8,"Allowed",,"https://esim.sm/en/travel-to/japan","2026-12-15","Before cashback.",3.6
+"Quibity","Japan","Japan 5 GB 30 days",30,5,FALSE,15.8,"Allowed",,"https://esim.sm/en/travel-to/japan","2026-12-15","Before cashback.",3.16
+"Quibity","Japan","Japan 10 GB 30 days",30,10,FALSE,23.5,"Allowed",,"https://esim.sm/en/travel-to/japan","2026-12-15","Before cashback.",2.35
+"Quibity","Japan","Japan 20 GB 30 days",30,20,FALSE,44.4,"Allowed",,"https://esim.sm/en/travel-to/japan","2026-12-15","Before cashback.",2.22
+"Quibity","Japan","Japan 50 GB 180 days",180,50,FALSE,131.6,"Allowed",,"https://esim.sm/en/travel-to/japan","2026-12-15","Before cashback.",2.632
+"SimOptions","Japan","Japan 1 GB 3 days",3,1,FALSE,2.5,"Allowed",,"https://www.simoptions.com/esim-japan/","2026-12-15","Discounted price. 1 country.",2.5
+"SimOptions","Japan","Japan 3 GB 3 days",3,3,FALSE,6.9,"Allowed",,"https://www.simoptions.com/esim-japan/","2026-12-15","Discounted price. 1 country.",2.3
+"SimOptions","Japan","Japan 5 GB 7 days",7,5,FALSE,10.5,"Allowed",,"https://www.simoptions.com/esim-japan/","2026-12-15","Discounted price. 1 country.",2.1
+"SimOptions","Japan","Japan 10 GB 7 days",7,10,FALSE,18.5,"Allowed",,"https://www.simoptions.com/esim-japan/","2026-12-15","Discounted price. 1 country.",1.85
+"SimOptions","Japan","Japan 20 GB 15 days",15,20,FALSE,36.5,"Allowed",,"https://www.simoptions.com/esim-japan/","2026-12-15","Discounted price. 1 country.",1.825
+"SimOptions","Japan","Japan 50 GB 30 days",30,50,FALSE,90.9,"Allowed",,"https://www.simoptions.com/esim-japan/","2026-12-15","Discounted price. 1 country.",1.818
+"SimOptions","Japan","Japan 60 GB 90 days",90,60,FALSE,108.9,"Allowed",,"https://www.simoptions.com/esim-japan/","2026-12-15","Discounted price. 1 country.",1.815
+"SimOptions","Europe","Europe 1 GB 3 days",3,1,FALSE,1.5,"Allowed",,"https://www.simoptions.com/esim-europe/","2026-12-15","Discounted price. 34 countries.",1.5
+"SimOptions","Europe","Europe 3 GB 3 days",3,3,FALSE,2.5,"Allowed",,"https://www.simoptions.com/esim-europe/","2026-12-15","Discounted price. 34 countries.",0.833333333333333
+"SimOptions","Europe","Europe 5 GB 7 days",7,5,FALSE,3.5,"Allowed",,"https://www.simoptions.com/esim-europe/","2026-12-15","Discounted price. 34 countries.",0.7
+"SimOptions","Europe","Europe 10 GB 7 days",7,10,FALSE,7.5,"Allowed",,"https://www.simoptions.com/esim-europe/","2026-12-15","Discounted price. 34 countries.",0.75
+"SimOptions","Europe","Europe 20 GB 15 days",15,20,FALSE,12.5,"Allowed",,"https://www.simoptions.com/esim-europe/","2026-12-15","Discounted price. 34 countries.",0.625
+"SimOptions","Global","Global 1 GB 3 days",3,1,FALSE,2.5,"Allowed",,"https://www.simoptions.com/esim-global/","2026-12-15","Discounted price. 95 countries.",2.5
+"SimOptions","Global","Global 3 GB 3 days",3,3,FALSE,4.9,"Allowed",,"https://www.simoptions.com/esim-global/","2026-12-15","Discounted price. 95 countries.",1.63333333333333
+"SimOptions","Global","Global 5 GB 7 days",7,5,FALSE,8.5,"Allowed",,"https://www.simoptions.com/esim-global/","2026-12-15","Discounted price. 95 countries.",1.7
+"SimOptions","Global","Global 10 GB 7 days",7,10,FALSE,15.5,"Allowed",,"https://www.simoptions.com/esim-global/","2026-12-15","Discounted price. 95 countries.",1.55
+"SimOptions","Global","Global 20 GB 15 days",15,20,FALSE,29.9,"Allowed",,"https://www.simoptions.com/esim-global/","2026-12-15","Discounted price. 95 countries.",1.495
+"SimOptions","Global","Global 50 GB 30 days",30,50,FALSE,74.9,"Allowed",,"https://www.simoptions.com/esim-global/","2026-12-15","Discounted price. 95 countries.",1.498
+"SimOptions","Global","Global 60 GB 90 days",90,60,FALSE,89.9,"Allowed",,"https://www.simoptions.com/esim-global/","2026-12-15","Discounted price. 95 countries.",1.49833333333333
+"Holafly","Japan","Japan Unlimited 3 days",3,,TRUE,11.9,"Allowed",3,"https://esim.holafly.com/esim-japan/","2026-12-15","FAQ specifies 1 GB per day purchased pooled across the trip.",
+"Holafly","Japan","Japan Unlimited 5 days",5,,TRUE,20.5,"Allowed",5,"https://esim.holafly.com/esim-japan/","2026-12-15","FAQ specifies 1 GB per day purchased pooled across the trip.",
+"Holafly","Japan","Japan Unlimited 7 days",7,,TRUE,27.5,"Allowed",7,"https://esim.holafly.com/esim-japan/","2026-12-15","FAQ specifies 1 GB per day purchased pooled across the trip.",
+"Holafly","Japan","Japan Unlimited 10 days",10,,TRUE,36.5,"Allowed",10,"https://esim.holafly.com/esim-japan/","2026-12-15","FAQ specifies 1 GB per day purchased pooled across the trip.",
+"Holafly","Japan","Japan Unlimited 15 days",15,,TRUE,50.5,"Allowed",15,"https://esim.holafly.com/esim-japan/","2026-12-15","FAQ specifies 1 GB per day purchased pooled across the trip.",
+"Holafly","Japan","Japan Unlimited 30 days",30,,TRUE,73.9,"Allowed",30,"https://esim.holafly.com/esim-japan/","2026-12-15","FAQ specifies 1 GB per day purchased pooled across the trip.",
+"Holafly","Europe","Europe Unlimited 3 days",3,,TRUE,11.9,"Allowed",3,"https://esim.holafly.com/esim-europe/","2026-12-15","FAQ specifies 1 GB per day purchased pooled across the trip.",
+"Holafly","Europe","Europe Unlimited 5 days",5,,TRUE,20.5,"Allowed",5,"https://esim.holafly.com/esim-europe/","2026-12-15","FAQ specifies 1 GB per day purchased pooled across the trip.",
+"Holafly","Europe","Europe Unlimited 7 days",7,,TRUE,27.5,"Allowed",7,"https://esim.holafly.com/esim-europe/","2026-12-15","FAQ specifies 1 GB per day purchased pooled across the trip.",
+"Holafly","Europe","Europe Unlimited 10 days",10,,TRUE,37.5,"Allowed",10,"https://esim.holafly.com/esim-europe/","2026-12-15","FAQ specifies 1 GB per day purchased pooled across the trip.",
+"Holafly","Europe","Europe Unlimited 15 days",15,,TRUE,51.5,"Allowed",15,"https://esim.holafly.com/esim-europe/","2026-12-15","FAQ specifies 1 GB per day purchased pooled across the trip.",
+"Holafly","Europe","Europe Unlimited 30 days",30,,TRUE,76.5,"Allowed",30,"https://esim.holafly.com/esim-europe/","2026-12-15","FAQ specifies 1 GB per day purchased pooled across the trip.",
+"Holafly","Global","Global Unlimited 3 days",3,,TRUE,24.9,"Allowed",3,"https://esim.holafly.com/esim-global/","2026-12-15","FAQ specifies 1 GB per day purchased pooled across the trip.",
+"Holafly","Global","Global Unlimited 5 days",5,,TRUE,36.9,"Allowed",5,"https://esim.holafly.com/esim-global/","2026-12-15","FAQ specifies 1 GB per day purchased pooled across the trip.",
+"Holafly","Global","Global Unlimited 7 days",7,,TRUE,46.9,"Allowed",7,"https://esim.holafly.com/esim-global/","2026-12-15","FAQ specifies 1 GB per day purchased pooled across the trip.",
+"Holafly","Global","Global Unlimited 10 days",10,,TRUE,66.5,"Allowed",10,"https://esim.holafly.com/esim-global/","2026-12-15","FAQ specifies 1 GB per day purchased pooled across the trip.",
+"Holafly","Global","Global Unlimited 15 days",15,,TRUE,96.9,"Allowed",15,"https://esim.holafly.com/esim-global/","2026-12-15","FAQ specifies 1 GB per day purchased pooled across the trip.",
+"Holafly","Global","Global Unlimited 30 days",30,,TRUE,161.5,"Allowed",30,"https://esim.holafly.com/esim-global/","2026-12-15","FAQ specifies 1 GB per day purchased pooled across the trip.",

@@ -1,0 +1,11 @@
+id,name,region,days,gb,share,price,initial,description
+JP1,Sora,Japan,7,20,7,490,5,20 GB of data with 7 GB for hotspot use.
+JP2,Kumo,Japan,7,12,10,590,4,A week of data for travel in Japan.
+JP3,Hikari,Japan,15,20,15,790,5,For longer trips and remote work.
+JP4,Nami,Japan,3,5,3,230,3,Maps and messaging on a short visit.
+EU1,Lisboa,Europe,5,6,5,330,4,A starter plan for a city break.
+EU2,Vienna,Europe,10,15,10,650,4,For business trips across Europe.
+EU3,Nord,Europe,30,35,25,1190,5,A full month of data in Europe.
+GL1,Atlas,Global,7,10,8,850,4,Coverage across Japan and Europe.
+GL2,Orbit,Global,15,25,20,1390,3,Share data on trips across continents.
+GL3,Terra,Global,30,50,40,2190,5,Our largest hotspot allowance for long trips.
