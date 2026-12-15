@@ -2,6 +2,7 @@ name: Roam Lab on GitHub Pages
 on:
   push:
     branches: [master]
+    paths: ["app/**"]
   workflow_dispatch:
 permissions:
   contents: read

@@ -1,0 +1,50 @@
+name: Deploy a matching Pages build
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: Completed build run for this exact app
+        required: true
+        type: string
+permissions:
+  actions: read
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: roam-lab-release
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.ref == 'refs/heads/master'
+    environment: github-pages
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify matching app and successful build
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ inputs.run_id }}
+        run: |
+          [[ "$RUN" =~ ^[0-9]+$ ]]
+          src=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN" --jq 'select(.event == "push" and .path == ".github/workflows/pages.yml") | .head_sha')
+          [[ "$src" =~ ^[0-9a-f]{40}$ ]]
+          git merge-base --is-ancestor "$src" HEAD
+          git diff --exit-code "$src" HEAD -- app/
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN/jobs" --jq '.jobs[]|select(.name == "shinylive / build")|.conclusion' | grep -qx success
+      - uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.run_id }}
+          path: bundle
+      - uses: actions/upload-artifact@v4
+        with:
+          name: github-pages
+          path: bundle/artifact.tar
+          retention-days: 1
+          compression-level: 0
+      - uses: actions/deploy-pages@v4
