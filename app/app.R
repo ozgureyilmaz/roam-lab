@@ -73,7 +73,7 @@ ui <- dashboardPage(skin = "black", title = "Roam Lab – eSIM",
           panel(h3("Seller catalog"),
             checkboxInput("complete", "Publish Kumo’s 10 GB hotspot limit", FALSE, width = "100%"),
             p("Only the visibility of Kumo’s hotspot limit changes. Prices stay the same."),
-            uiOutput("offer"), downloadButton("export", "Download catalog (JSON)")))),
+            uiOutput("offer"), uiOutput("catalogLink")))),
       # 2d. Shopping cart
       tabItem(tabName = "cart",
         titleBlock("Shopping Cart", "You can add each plan once. Select a row to remove a plan."),
@@ -218,13 +218,13 @@ server <- function(input, output, session) {
       primary("accept", "Add to Cart"))
   })
   observeEvent(input$accept, addItem(choice()$id), ignoreInit = TRUE)
-  output$export <- downloadHandler(
-    filename = function() if (input$complete) "complete.json" else "missing.json",
-    content = function(file) {
-      d <- catalog()[c("id","name","region","days","gb","share","price","description")]
-      names(d)[5:7] <- c("total_gb","hotspot_gb","price_try")
-      jsonlite::write_json(d, file, pretty = TRUE, na = "null")
-    })
+  output$catalogLink <- renderUI({
+    file <- if (input$complete) "complete.json" else "missing.json"
+    d <- catalog()[c("id","name","region","days","gb","share","price","description")]
+    names(d)[5:7] <- c("total_gb","hotspot_gb","price_try")
+    json <- jsonlite::toJSON(d, pretty = TRUE, na = "null")
+    href <- base64enc::dataURI(data = charToRaw(json), mime = "application/json")
+    tags$a(id="export", class="btn btn-default", href=href, download=file, icon("download"), "Download catalog (JSON)") })
 
   # 7. Keep plans in the same order in both charts.
   chart <- function(d, pricePlot) {

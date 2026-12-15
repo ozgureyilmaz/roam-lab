@@ -40,7 +40,9 @@ for(let [label,id] of [['prices','frequency'],['coverage','heat'],['sources','ev
 await tab('contact');await app.waitForSelector('.leaflet-marker-icon',{timeout:30000});console.log("map OK")
 await tab('lab');await show('Hikari · 790 TL');await click('#complete');await show('Kumo · 590 TL');console.log('agent OK')
 const [d]=await Promise.all([p.waitForEvent('download',{timeout:30000}),click('#export')])
-console.log('JSON',d.suggestedFilename(),await d.failure())
+const data=JSON.parse(require('fs').readFileSync(await d.path(),'utf8'))
+if(d.suggestedFilename()!=='complete.json'||data.length!==10||data[1].hotspot_gb!==10)throw Error('Incorrect JSON')
+console.log('JSON verified',d.suggestedFilename())
 console.log('PASS')
 }catch(e){for(let f of p.frames())console.log((await f.locator('body').innerText({timeout:3000})).slice(-600));throw e}finally{await p.screenshot({path:'live.png'});await b.close()}
 })()
